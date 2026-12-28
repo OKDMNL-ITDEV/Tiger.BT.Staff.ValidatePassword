@@ -3,7 +3,7 @@ Interface used to Validate Team Member's password from Active Directory
 ----------------------------------------------------
 ----------------------------------------------------
 Dependencies:
-None
+1. Tiger.BT.Staff.ADServices
 ----------------------------------------------------
 ----------------------------------------------------
 CHANGES
